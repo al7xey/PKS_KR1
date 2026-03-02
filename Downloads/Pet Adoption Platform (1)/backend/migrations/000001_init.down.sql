@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS adoption_requests;
+DROP TABLE IF EXISTS available_statuses;
+DROP TABLE IF EXISTS cats;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS breeds;
+DROP TABLE IF EXISTS cat_statuses;
+DROP TABLE IF EXISTS roles;
